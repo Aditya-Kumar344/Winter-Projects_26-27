@@ -1,7 +1,7 @@
 # Week 0 — Basic Practice Assignment
 
-**Name:**  
-**GitHub Username:**  
+**Name: Riddhima Mittal**  
+**GitHub Username: brderviolenced15**  
 
 Answer the following questions and complete the Python task.
 
